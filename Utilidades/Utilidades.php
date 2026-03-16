@@ -44,4 +44,18 @@ class Utilidades
             }
         }
     }
+    public static function leerTexto(string $msj, string $aviso) : string{
+    while (true) {
+        $texto = trim (readline($msj . ': '));
+        if ($texto!== '') {
+         return $texto;  
+        } else {
+         echo "Debe escribir $aviso \n";   
+        }
+        
+        
+    }
+    
 }
+}
+
